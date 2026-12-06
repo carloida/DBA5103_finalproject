@@ -31,17 +31,12 @@ const reportHtml = `<!doctype html>
         <strong>Submitted research paper</strong>
         <span>35 pages · DBA5103 Operations Research and Analytics · Group 7</span>
       </div>
-      <object
+      <iframe
         class="pdf-reader"
-        data="./research-paper.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
-        type="application/pdf"
-        aria-label="Detailed SF Bike Share redistribution research paper"
-      >
-        <div class="reader-fallback">
-          <h1>Report preview unavailable</h1>
-          <p>This browser cannot display the embedded research paper. Open this page in a current version of Chrome, Edge, Firefox or Safari.</p>
-        </div>
-      </object>
+        src="./research-paper.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
+        title="Detailed SF Bike Share redistribution research paper"
+        loading="eager"
+      ></iframe>
     </main>
   </body>
 </html>`;

@@ -20,9 +20,6 @@ a { color: inherit; }
 .reader-context { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; color: #5a7186; font-size: 0.8rem; }
 .reader-context strong { color: #0d2b49; }
 .pdf-reader { flex: 1; width: 100%; min-height: 600px; border: 1px solid #cbd7e1; border-radius: 10px; background: white; box-shadow: 0 12px 36px rgba(6, 23, 40, 0.1); }
-.reader-fallback { max-width: 640px; margin: 12vh auto; padding: 30px; text-align: center; }
-.reader-fallback h1 { font-size: 1.6rem; }
-.reader-fallback p { color: #5a7186; line-height: 1.6; }
 
 @media (max-width: 680px) {
   .reader-bar-inner, .report-shell { width: min(100% - 20px, 1200px); }

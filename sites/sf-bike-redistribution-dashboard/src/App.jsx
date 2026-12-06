@@ -542,7 +542,7 @@ function App() {
                 <h2 id="report-dialog-title">Detailed project report</h2>
               </div>
               <div className="report-modal-actions">
-                <a href="./report/" target="_blank" rel="noreferrer">Open in full page</a>
+                <a href="./report/research-paper.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH" target="_blank" rel="noreferrer">Open in full page</a>
                 <button ref={reportCloseButton} type="button" onClick={() => setReportOpen(false)} aria-label="Close report reader">Close</button>
               </div>
             </div>

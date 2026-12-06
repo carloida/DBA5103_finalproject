@@ -1,5 +1,7 @@
 # Published project pipeline
 
+**6 December handoff:** the [final Word report](../DBA5103_Final_Report_FINAL.docx) and [consolidated project/front-end reference](../PROJECT_REFERENCE.md) are now the fastest starting points for a new contributor or coding assistant. The pipeline and numerical artifacts below remain the frozen research release; the first front end should read these saved results rather than present the model as a live operational optimizer.
+
 **Exact-plan download:** [original ZIP, 187 CSVs, replay/cost checks and verification command](../output/sf_bikeshare/optimization_14days_2026-11-22/EXACT_PLAN_AUDIT_README.md). Use `python sf_bikeshare/check_exact_report_routing.py` for fixed-plan replay and supplied-certificate validation without re-solving allocation.
 
 **Team's main reference:** this document on the repository's `main` branch is the current reference for the complete pipeline and its supplementary files. Older drafts, posters and experimental branches are historical context; keep future report and implementation changes consistent with the assumptions and scope recorded here. Outstanding gaps remain visible in the linked reviews.

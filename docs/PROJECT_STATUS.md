@@ -1,5 +1,7 @@
 # Project status - 22 November 2026
 
+**6 December handoff update:** the final Word report is now included at [`DBA5103_Final_Report_FINAL.docx`](../DBA5103_Final_Report_FINAL.docx), and the consolidated [`PROJECT_REFERENCE.md`](../PROJECT_REFERENCE.md) records the current front-end readiness decision, recomputed headline results and final consistency review. The numerical release remains frozen. Five small wording corrections are still recommended; they do not require new experiments.
+
 The [pipeline on main](SF_Bikeshare_Project_Pipeline_Report.md) is the team's main reference, as explicitly designated by Carlo. Its supporting reviews record outstanding report/model limitations alongside the completed work.
 
 Routing update: [Joohee's exact reported plans and ZIP](../output/sf_bikeshare/optimization_14days_2026-11-22/EXACT_PLAN_AUDIT_README.md) are now published and independently checked. They reproduce the 766 bikes and USD202.316 Stage 1 gain; all 133 active hours pass conditionally at one-minute setup. Route-cost changes reproduce -USD878.71/-USD4,191.83. The [v2 review](FINAL_REPORT_V2_REVIEW_2026-11-22.md) lists four remaining interpretation edits; Carlo's different re-solve remains separate.

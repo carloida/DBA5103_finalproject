@@ -548,9 +548,9 @@ function App() {
             </div>
             <iframe
               className="report-frame"
-              src="./report/"
+              src="./report/research-paper.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
               title="Detailed SF Bike Share redistribution report"
-              sandbox="allow-same-origin allow-popups"
+              loading="eager"
             />
           </div>
           <button className="report-backdrop" type="button" onClick={() => setReportOpen(false)} aria-label="Close report reader" />

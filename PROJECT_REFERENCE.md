@@ -206,6 +206,7 @@ Do not make the browser depend on the raw 2 GB source files or the local DuckDB 
 | `README.md` | Repository overview and public entry point |
 | `PROJECT_REFERENCE.md` | This consolidated handoff for people and coding assistants |
 | `DBA5103_Final_Report_FINAL.docx` | Final team report |
+| `sites/sf-bike-redistribution-dashboard/` | React results dashboard and embedded research-paper reader |
 | `docs/SF_Bikeshare_Project_Pipeline_Report.md` | Canonical detailed pipeline and assumptions |
 | `docs/FINAL_REPORT_V2_REVIEW_2026-11-22.md` | Earlier report audit and correction history |
 | `docs/PIPELINE_END_TO_END_REVIEW_2026-11-22.md` | End-to-end method review |

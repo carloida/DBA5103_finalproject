@@ -9,6 +9,9 @@
 !/requirements-integration.txt
 !/docs/
 !/sf_bikeshare/
+!/sites/
+!/sites/sf-bike-redistribution-dashboard/
+!/sites/sf-bike-redistribution-dashboard/**
 !/CitiBike_JC_202609_EDA.py
 !/CitiBike_JC_202609_EDA.ipynb
 !/output/
@@ -29,6 +32,7 @@
 # Scoped derived station dimension in the V3 handoff; raw station.csv stays excluded.
 !/output/sf_bikeshare/model_inputs_v3/station.csv
 !/output/sf_bikeshare/robustness_testing/**/station.csv
+!/sites/sf-bike-redistribution-dashboard/public/data/station.csv
 *.parquet
 !/output/sf_bikeshare/subset_assessment/candidate_observed_station_hours.parquet
 *.zip
